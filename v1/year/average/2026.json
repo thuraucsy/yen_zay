@@ -3030,5 +3030,18 @@
                 "Count": 2
             }
         }
+    },
+    "202612": {
+        "Items": {
+            "01": {
+                "YearMonth": "2026/12",
+                "USDRatePerDollar": 160.102466,
+                "MMKRatePerYen": 28.6563,
+                "DayTime": "01 00:00",
+                "USDRatePerDollarTotal": 320.204932,
+                "MMKRatePerYenTotal": 57.3126,
+                "Count": 2
+            }
+        }
     }
 }
