@@ -53,6 +53,15 @@
             "USDRatePerDollarTotal": 322.78919900000005,
             "MMKRatePerYenTotal": 56.8854,
             "Count": 2
+        },
+        "08": {
+            "YearMonth": "2026/12",
+            "USDRatePerDollar": 161.23831,
+            "MMKRatePerYen": 28.5171,
+            "DayTime": "08 00:00",
+            "USDRatePerDollarTotal": 322.47662,
+            "MMKRatePerYenTotal": 57.0342,
+            "Count": 2
         }
     }
 }
