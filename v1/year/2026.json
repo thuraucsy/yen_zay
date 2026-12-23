@@ -6339,9 +6339,27 @@
                 "PlatinumPriceYenPerGram": "7873",
                 "MMKRatePerYen": "27.666200",
                 "DayTime": "21 13:40"
+            },
+            {
+                "YearMonth": "2026/12",
+                "USDRatePerDollar": "162.25864",
+                "GoldPriceDateTime": "2026/12/22 9:30:00",
+                "GoldPriceYenPerGram": "20902",
+                "PlatinumPriceYenPerGram": "7818",
+                "MMKRatePerYen": "27.674700",
+                "DayTime": "22 10:10"
+            },
+            {
+                "YearMonth": "2026/12",
+                "USDRatePerDollar": "162.25864",
+                "GoldPriceDateTime": "2026/12/22 14:00:00",
+                "GoldPriceYenPerGram": "20760",
+                "PlatinumPriceYenPerGram": "7716",
+                "MMKRatePerYen": "27.674700",
+                "DayTime": "22 14:00"
             }
         ],
-        "Count": 33,
-        "ScannedCount": 33
+        "Count": 35,
+        "ScannedCount": 35
     }
 }
